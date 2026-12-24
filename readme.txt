@@ -16,7 +16,10 @@ des résultats et du rapport réalisés dans le cadre du projet GenAI Quality La
   consulter les données, sélectionner l'un des modèles entraînés (Scénario A
   ou Scénario B), soumettre une image, visualiser le score de reconstruction,
   la décision finale (normale / anormale) et exporter un rapport PDF.
-
+  
+- app/echantillon_test/ 
+  Lot d'image permettant de tester l'analyse d'image de l'application 
+  
 - model/
   Poids sauvegardés des modèles entraînés (notamment le modèle génératif
   vae_v3_best.pth ainsi que les autoencodeurs convolutionnels des scénarios
