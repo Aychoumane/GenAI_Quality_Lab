@@ -1,0 +1,6 @@
+source_split,defect,nombre_images
+test,broken_large,20
+test,broken_small,22
+test,contamination,21
+test,good,20
+train,good,209
